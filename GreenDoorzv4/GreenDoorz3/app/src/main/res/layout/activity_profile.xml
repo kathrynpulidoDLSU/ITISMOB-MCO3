@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- ===== Top bar ===== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@android:color/white"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/back"
+            android:src="@drawable/ic_arrow_back"
+            android:tint="@color/text_dark" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/poppins_semibold"
+            android:gravity="center"
+            android:text="@string/my_profile"
+            android:textColor="@color/text_dark"
+            android:textSize="18sp" />
+
+        <ImageButton
+            android:id="@+id/btnEditProfileTop"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/edit_profile"
+            android:src="@drawable/ic_edit"
+            android:tint="@color/green_primary" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/surface"
+        android:clipToPadding="false"
+        android:paddingBottom="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp">
+
+            <!-- ===== Header: avatar, name, ID ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingTop="24dp">
+
+                <TextView
+                    android:id="@+id/tvAvatarInitials"
+                    android:layout_width="96dp"
+                    android:layout_height="96dp"
+                    android:background="@drawable/bg_avatar_circle"
+                    android:fontFamily="@font/poppins_bold"
+                    android:gravity="center"
+                    android:textColor="@android:color/white"
+                    android:textSize="32sp"
+                    tools:text="JC" />
+
+                <TextView
+                    android:id="@+id/tvFullName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:fontFamily="@font/poppins_bold"
+                    android:textColor="@color/text_dark"
+                    android:textSize="22sp"
+                    tools:text="Juan Dela Cruz" />
+
+                <TextView
+                    android:id="@+id/tvUsername"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins"
+                    android:textColor="@color/text_muted"
+                    android:textSize="14sp"
+                    tools:text="\@juandc" />
+
+                <TextView
+                    android:id="@+id/tvRolePill"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/bg_pill"
+                    android:fontFamily="@font/poppins_medium"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="4dp"
+                    android:textColor="@color/green_primary"
+                    android:textSize="12sp"
+                    tools:text="Student" />
+            </LinearLayout>
+
+            <!-- ===== Stats ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/bg_card_green"
+                android:baselineAligned="false"
+                android:orientation="horizontal"
+                android:paddingVertical="16dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvStatBookings"
+                        style="@style/ProfileStatNumber"
+                        tools:text="12" />
+
+                    <TextView
+                        style="@style/ProfileStatLabel"
+                        android:text="@string/stat_bookings" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="match_parent"
+                    android:background="@color/green_divider" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvStatHours"
+                        style="@style/ProfileStatNumber"
+                        tools:text="28" />
+
+                    <TextView
+                        style="@style/ProfileStatLabel"
+                        android:text="@string/stat_hours" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="match_parent"
+                    android:background="@color/green_divider" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvStatUpcoming"
+                        style="@style/ProfileStatNumber"
+                        tools:text="2" />
+
+                    <TextView
+                        style="@style/ProfileStatLabel"
+                        android:text="@string/stat_upcoming" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ===== Next booking ===== -->
+            <TextView
+                style="@style/ProfileSectionHeader"
+                android:text="@string/next_booking" />
+
+            <LinearLayout
+                android:id="@+id/cardNextBooking"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvBookingRoom"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:textColor="@color/text_dark"
+                        android:textSize="16sp"
+                        tools:text="Discussion Room 4" />
+
+                    <TextView
+                        android:id="@+id/tvBookingStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_pill_solid"
+                        android:fontFamily="@font/poppins_medium"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="2dp"
+                        android:textColor="@android:color/white"
+                        android:textSize="11sp"
+                        tools:text="Confirmed" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_place"
+                        android:tint="@color/text_muted" />
+
+                    <TextView
+                        android:id="@+id/tvBookingLocation"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:fontFamily="@font/poppins"
+                        android:textColor="@color/text_muted"
+                        android:textSize="13sp"
+                        tools:text="Henry Sy Sr. Hall, 7th Floor" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_time"
+                        android:tint="@color/text_muted" />
+
+                    <TextView
+                        android:id="@+id/tvBookingTime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:fontFamily="@font/poppins"
+                        android:textColor="@color/text_muted"
+                        android:textSize="13sp"
+                        tools:text="Thu, Oct 30 · 1:00 – 3:00 PM" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ===== Account info ===== -->
+            <TextView
+                style="@style/ProfileSectionHeader"
+                android:text="@string/section_account" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical">
+
+                <LinearLayout style="@style/ProfileRow">
+
+                    <ImageView
+                        style="@style/ProfileRowIcon"
+                        android:src="@drawable/ic_email" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/ProfileRowLabel"
+                            android:text="@string/label_email" />
+
+                        <TextView
+                            android:id="@+id/tvEmail"
+                            style="@style/ProfileRowValue"
+                            tools:text="juan_delacruz@dlsu.edu.ph" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <View style="@style/ProfileDivider" />
+
+                <LinearLayout style="@style/ProfileRow">
+
+                    <ImageView
+                        style="@style/ProfileRowIcon"
+                        android:src="@drawable/ic_person" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/ProfileRowLabel"
+                            android:text="@string/label_id_number" />
+
+                        <TextView
+                            android:id="@+id/tvIdNumber"
+                            style="@style/ProfileRowValue"
+                            tools:text="12345678" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <View style="@style/ProfileDivider" />
+
+                <LinearLayout style="@style/ProfileRow">
+
+                    <ImageView
+                        style="@style/ProfileRowIcon"
+                        android:src="@drawable/ic_school" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/ProfileRowLabel"
+                            android:text="@string/label_college" />
+
+                        <TextView
+                            android:id="@+id/tvCollege"
+                            style="@style/ProfileRowValue"
+                            tools:text="College of Computer Studies" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ===== Settings ===== -->
+            <TextView
+                style="@style/ProfileSectionHeader"
+                android:text="@string/section_settings" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/rowEditProfile"
+                    style="@style/ProfileRow"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        style="@style/ProfileRowIcon"
+                        android:src="@drawable/ic_edit" />
+
+                    <TextView
+                        style="@style/ProfileRowValue"
+                        android:layout_width="0dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:text="@string/edit_profile" />
+
+                    <ImageView style="@style/ProfileRowChevron" />
+                </LinearLayout>
+
+                <View style="@style/ProfileDivider" />
+
+                <LinearLayout
+                    android:id="@+id/rowMyBookings"
+                    style="@style/ProfileRow"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        style="@style/ProfileRowIcon"
+                        android:src="@drawable/ic_event" />
+
+                    <TextView
+                        style="@style/ProfileRowValue"
+                        android:layout_width="0dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:text="@string/my_bookings" />
+
+                    <ImageView style="@style/ProfileRowChevron" />
+                </LinearLayout>
+
+                <View style="@style/ProfileDivider" />
+
+                <LinearLayout
+                    android:id="@+id/rowNotifications"
+                    style="@style/ProfileRow"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        style="@style/ProfileRowIcon"
+                        android:src="@drawable/ic_notifications" />
+
+                    <TextView
+                        style="@style/ProfileRowValue"
+                        android:layout_width="0dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:text="@string/notifications" />
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/switchNotifications"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:contentDescription="@string/notifications" />
+                </LinearLayout>
+
+                <View style="@style/ProfileDivider" />
+
+                <LinearLayout
+                    android:id="@+id/rowChangePassword"
+                    style="@style/ProfileRow"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        style="@style/ProfileRowIcon"
+                        android:src="@drawable/ic_lock" />
+
+                    <TextView
+                        style="@style/ProfileRowValue"
+                        android:layout_width="0dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:text="@string/change_password" />
+
+                    <ImageView style="@style/ProfileRowChevron" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ===== Log out ===== -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="32dp"
+                android:background="@drawable/bg_button_outline_red"
+                android:fontFamily="@font/poppins_bold"
+                android:text="@string/log_out"
+                android:textAllCaps="false"
+                android:textColor="@color/red_logout"
+                android:textSize="16sp"
+                app:backgroundTint="@null"
+                app:icon="@drawable/ic_logout"
+                app:iconGravity="textStart"
+                app:iconTint="@color/red_logout" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

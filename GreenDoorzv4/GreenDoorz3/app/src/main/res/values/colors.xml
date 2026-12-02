@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- GreenDoorz colors -->
+    <color name="green_primary">#008148</color>
+    <color name="green_dark">#034732</color>
+    <color name="green_light">#AAF3DC</color>
+    <color name="screen_bg">#F4F7F4</color>
+    <color name="text_dark">#14201A</color>
+    <color name="text_muted">#4F5F57</color>
+    <color name="card_border">#DCE5DF</color>
+    <color name="field_bg">#DCE8E0</color>
+    <color name="pill_bg">#E6E6E6</color>
+
+    <!-- Profile page -->
+    <color name="green_light">#E6F4EC</color>
+    <color name="green_divider">#C3E3D1</color>
+    <color name="surface">#F7F8F7</color>
+    <color name="divider">#EEEEEE</color>
+    <color name="text_muted">#757575</color>
+    <color name="red_logout">#D93025</color>
+</resources>
