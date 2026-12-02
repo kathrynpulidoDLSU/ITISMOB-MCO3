@@ -16,7 +16,7 @@ public class RoomDetailsActivity extends AppCompatActivity {
     ImageButton btnBack;
     MaterialButton btnBook;
 
-    String roomName = "Discussion Room 4";
+    String roomName = "Discussion Room 2";
     String roomLocation = "Henry Sy Sr. Hall, 7th Floor";
 
     @Override
