@@ -1,0 +1,250 @@
+[
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_bg_avatar_circle.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\bg_avatar_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_bg_button_outline_red.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\bg_button_outline_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_bg_dot.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\bg_dot.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\font_poppins_thin.ttf.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\font\\poppins_thin.ttf"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\layout_activity_register_step1.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\layout\\activity_register_step1.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\font_poppins_extralight.ttf.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\font\\poppins_extralight.ttf"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\font_poppins_extrabold.ttf.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\font\\poppins_extrabold.ttf"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_bg_input_field.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\bg_input_field.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_bg_status_tag.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\bg_status_tag.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\font_poppins.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\font\\poppins.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\font_poppins_semibold.ttf.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\font\\poppins_semibold.ttf"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_email.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\font_poppins_medium.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\font\\poppins_medium.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_event.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_event.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_bg_nav_bar.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\bg_nav_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\layout_activity_register_step3.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\layout\\activity_register_step3.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_button_rounded.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\button_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_bg_hero_card.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\bg_hero_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_rounded_edittext.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\rounded_edittext.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\layout_item_reservation.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\layout\\item_reservation.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_school.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_school.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_bg_card_green.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\bg_card_green.xml"
+    },
+    {
+        "merged": "com.example.greendoorz.app-debug-40:/layout_activity_login.xml.flat",
+        "source": "com.example.greendoorz.app-main-42:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\layout_item_room.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\layout\\item_room.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\layout_activity_register_step2.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\layout\\activity_register_step2.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\layout_activity_rooms.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\layout\\activity_rooms.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\font_poppins_light.ttf.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\font\\poppins_light.ttf"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_greendoorz_logo.png.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\greendoorz_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_time.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_time.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_bg_icon_tile.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\bg_icon_tile.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_place.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_place.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_notifications.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_bg_pill_solid.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\bg_pill_solid.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\font_poppins_bold.ttf.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\font\\poppins_bold.ttf"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_bg_pill.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\bg_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\layout_activity_room_details.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\layout\\activity_room_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-debug-40:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\cessy\\.gradle\\daemon\\9.6.0\\com.example.greendoorz.app-main-42:\\drawable\\ic_launcher_foreground.xml"
+    }
+]

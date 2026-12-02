@@ -11,14 +11,14 @@
     <color name="text_dark">#14201A</color>
     <color name="text_muted">#4F5F57</color>
     <color name="card_border">#DCE5DF</color>
+    <color name="gray_border">#DCE5DF</color>
     <color name="field_bg">#DCE8E0</color>
     <color name="pill_bg">#E6E6E6</color>
 
     <!-- Profile page -->
-    <color name="green_light">#E6F4EC</color>
+    <color name="green_light2">#E6F4EC</color>
     <color name="green_divider">#C3E3D1</color>
     <color name="surface">#F7F8F7</color>
     <color name="divider">#EEEEEE</color>
-    <color name="text_muted">#757575</color>
     <color name="red_logout">#D93025</color>
 </resources>

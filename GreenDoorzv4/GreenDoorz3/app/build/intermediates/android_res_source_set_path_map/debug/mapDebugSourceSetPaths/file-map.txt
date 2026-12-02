@@ -1,0 +1,8 @@
+com.example.greendoorz.app-pngs-0 C:\Users\cessy\AndroidStudioProjects\ITISMOB-MCO3\GreenDoorzv4\GreenDoorz3\app\build\generated\res\pngs\debug
+com.example.greendoorz.app-updated_navigation_xml-1 C:\Users\cessy\AndroidStudioProjects\ITISMOB-MCO3\GreenDoorzv4\GreenDoorz3\app\build\generated\updated_navigation_xml\debug
+com.example.greendoorz.app-packageDebugResources-2 C:\Users\cessy\AndroidStudioProjects\ITISMOB-MCO3\GreenDoorzv4\GreenDoorz3\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.greendoorz.app-packageDebugResources-3 C:\Users\cessy\AndroidStudioProjects\ITISMOB-MCO3\GreenDoorzv4\GreenDoorz3\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.greendoorz.app-debug-4 C:\Users\cessy\AndroidStudioProjects\ITISMOB-MCO3\GreenDoorzv4\GreenDoorz3\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.greendoorz.app-debug-5 C:\Users\cessy\AndroidStudioProjects\ITISMOB-MCO3\GreenDoorzv4\GreenDoorz3\app\src\debug\res
+com.example.greendoorz.app-main-6 C:\Users\cessy\AndroidStudioProjects\ITISMOB-MCO3\GreenDoorzv4\GreenDoorz3\app\src\main\res
+gradleHome-0 C:\Users\cessy\.gradle
