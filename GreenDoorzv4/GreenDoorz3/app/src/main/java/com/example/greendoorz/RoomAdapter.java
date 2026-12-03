@@ -8,7 +8,6 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
@@ -56,15 +55,14 @@ public class RoomAdapter extends RecyclerView.Adapter<RoomAdapter.ViewHolder> {
 
         holder.btnDetails.setOnClickListener(v -> {
             Intent intent = new Intent(context, RoomDetailsActivity.class);
+            intent.putExtra("EXTRA_ROOM_NAME", room.getRoomName());
             intent.putExtra("room", room);
             context.startActivity(intent);
         });
     }
 
     @Override
-    public int getItemCount() {
-        return list.size();
-    }
+    public int getItemCount() { return list.size(); }
 
     public static class ViewHolder extends RecyclerView.ViewHolder {
         TextView tvRoomName, tvRoomInfo, tvStatus;
