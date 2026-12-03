@@ -16,7 +16,6 @@ import java.util.ArrayList;
 
 public class ReservationAdapter extends RecyclerView.Adapter<ReservationAdapter.ViewHolder> {
 
-    /** MainActivity implements this so it can show the dialogs and touch the database. */
     public interface Listener {
         void onDetails(Reservation reservation);
         void onCancel(Reservation reservation);
