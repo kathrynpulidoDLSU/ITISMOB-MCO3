@@ -230,6 +230,7 @@
                 </LinearLayout>
 
                 <LinearLayout
+                    android:id="@+id/rowBookingLocation"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
@@ -280,6 +281,20 @@
                 </LinearLayout>
             </LinearLayout>
 
+            <!-- Shown instead of the card when there is no upcoming booking -->
+            <TextView
+                android:id="@+id/tvNoBooking"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:fontFamily="@font/poppins"
+                android:gravity="center"
+                android:padding="20dp"
+                android:text="@string/no_upcoming_booking"
+                android:textColor="@color/text_muted"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
             <!-- ===== Account info ===== -->
             <TextView
                 style="@style/ProfileSectionHeader"
@@ -321,7 +336,7 @@
 
                     <ImageView
                         style="@style/ProfileRowIcon"
-                        android:src="@drawable/ic_person" />
+                        android:src="@drawable/ic_phone" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -332,38 +347,12 @@
 
                         <TextView
                             style="@style/ProfileRowLabel"
-                            android:text="@string/label_id_number" />
+                            android:text="@string/label_mobile" />
 
                         <TextView
-                            android:id="@+id/tvIdNumber"
+                            android:id="@+id/tvMobile"
                             style="@style/ProfileRowValue"
-                            tools:text="12345678" />
-                    </LinearLayout>
-                </LinearLayout>
-
-                <View style="@style/ProfileDivider" />
-
-                <LinearLayout style="@style/ProfileRow">
-
-                    <ImageView
-                        style="@style/ProfileRowIcon"
-                        android:src="@drawable/ic_school" />
-
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="16dp"
-                        android:layout_weight="1"
-                        android:orientation="vertical">
-
-                        <TextView
-                            style="@style/ProfileRowLabel"
-                            android:text="@string/label_college" />
-
-                        <TextView
-                            android:id="@+id/tvCollege"
-                            style="@style/ProfileRowValue"
-                            tools:text="College of Computer Studies" />
+                            tools:text="09171234567" />
                     </LinearLayout>
                 </LinearLayout>
             </LinearLayout>
