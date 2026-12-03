@@ -32,6 +32,25 @@ public class DatabaseHelper extends SQLiteOpenHelper {
                     COL_PASSWORD + " TEXT NOT NULL" +
                     ");";
 
+    // Rooms table
+    public static final String TABLE_ROOMS = "rooms";
+    public static final String COLUMN_ID = "id";
+    public static final String COLUMN_ROOM_NAME = "room_name";
+    public static final String COLUMN_BUILDING = "building";
+    public static final String COLUMN_FLOOR = "floor";
+    public static final String COLUMN_SEATS = "seats";
+    public static final String COLUMN_STATUS = "status";
+
+    private static final String CREATE_TABLE_ROOMS =
+            "CREATE TABLE " + TABLE_ROOMS + " (" +
+                    COLUMN_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+                    COLUMN_ROOM_NAME + " TEXT NOT NULL, " +
+                    COLUMN_BUILDING + " TEXT NOT NULL, " +
+                    COLUMN_FLOOR + " INTEGER NOT NULL, " +
+                    COLUMN_SEATS + " INTEGER NOT NULL, " +
+                    COLUMN_STATUS + " TEXT NOT NULL" +
+                    ");";
+
     public DatabaseHelper(Context context) {
         super(context, DATABASE_NAME, null, DATABASE_VERSION);
     }
@@ -39,13 +58,84 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     @Override
     public void onCreate(SQLiteDatabase db) {
         db.execSQL(CREATE_TABLE_USERS);
-        // Teammates can add db.execSQL(CREATE_TABLE_ROOMS) and db.execSQL(CREATE_TABLE_RESERVATIONS) here
+        db.execSQL(CREATE_TABLE_ROOMS);
+        seedRooms(db);
     }
 
     @Override
     public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
         db.execSQL("DROP TABLE IF EXISTS " + TABLE_USERS);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_ROOMS);
         onCreate(db);
+    }
+
+     private void seedRooms(SQLiteDatabase db) {
+        insertRoom(db, "G302", "Gokongwei", 3, 6, "Available");
+        insertRoom(db, "G303", "Gokongwei", 3, 6, "Available");
+        insertRoom(db, "G304", "Gokongwei", 3, 6, "Available");
+        insertRoom(db, "G305", "Gokongwei", 3, 8, "Reserved");
+        insertRoom(db, "A101", "Andrew", 1, 4, "Available");
+        insertRoom(db, "A205", "Andrew", 2, 10, "Occupied");
+    }
+
+    private void insertRoom(SQLiteDatabase db, String name, String building, int floor, int seats, String status) {
+        ContentValues values = new ContentValues();
+        values.put(COLUMN_ROOM_NAME, name);
+        values.put(COLUMN_BUILDING, building);
+        values.put(COLUMN_FLOOR, floor);
+        values.put(COLUMN_SEATS, seats);
+        values.put(COLUMN_STATUS, status);
+        db.insert(TABLE_ROOMS, null, values);
+    }
+
+     public ArrayList<Room> getAllRooms() {
+        ArrayList<Room> roomList = new ArrayList<>();
+        SQLiteDatabase db = this.getReadableDatabase();
+        Cursor cursor = db.rawQuery("SELECT * FROM " + TABLE_ROOMS, null);
+
+        if (cursor.moveToFirst()) {
+            do {
+                String name = cursor.getString(cursor.getColumnIndexOrThrow(COLUMN_ROOM_NAME));
+                String building = cursor.getString(cursor.getColumnIndexOrThrow(COLUMN_BUILDING));
+                int floor = cursor.getInt(cursor.getColumnIndexOrThrow(COLUMN_FLOOR));
+                int seats = cursor.getInt(cursor.getColumnIndexOrThrow(COLUMN_SEATS));
+                String status = cursor.getString(cursor.getColumnIndexOrThrow(COLUMN_STATUS));
+
+                roomList.add(new Room(name, building, floor, seats, status));
+            } while (cursor.moveToNext());
+        }
+        cursor.close();
+        db.close();
+        return roomList;
+    }
+
+    public ArrayList<Room> getRoomsByBuilding(String building) {
+        ArrayList<Room> roomList = new ArrayList<>();
+        SQLiteDatabase db = this.getReadableDatabase();
+        Cursor cursor = db.rawQuery("SELECT * FROM " + TABLE_ROOMS + " WHERE " + COLUMN_BUILDING + " = ?", new String[]{building});
+
+        if (cursor.moveToFirst()) {
+            do {
+                String name = cursor.getString(cursor.getColumnIndexOrThrow(COLUMN_ROOM_NAME));
+                String bldg = cursor.getString(cursor.getColumnIndexOrThrow(COLUMN_BUILDING));
+                int floor = cursor.getInt(cursor.getColumnIndexOrThrow(COLUMN_FLOOR));
+                int seats = cursor.getInt(cursor.getColumnIndexOrThrow(COLUMN_SEATS));
+                String status = cursor.getString(cursor.getColumnIndexOrThrow(COLUMN_STATUS));
+
+                roomList.add(new Room(name, bldg, floor, seats, status));
+            } while (cursor.moveToNext());
+        }
+        cursor.close();
+        db.close();
+        return roomList;
+    }
+
+    public void updateRoomStatus(String roomName, String status) {
+        SQLiteDatabase db = this.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(COLUMN_STATUS, status);
+        db.update(TABLE_ROOMS, values, COLUMN_ROOM_NAME + " = ?", new String[]{roomName});
+        db.close();
     }
 
     public boolean isUsernameTaken(String username) {
