@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">GreenDoorz</string>
+    <string name="smarter_spaces_for_smarter_learning">Smarter spaces for smarter learning.</string>
+    <string name="greendoorz_logo">GreenDoorz Logo</string>
+    <string name="greendoorz">GreenDoorz</string>
+    <string name="smarter_spaces_for_smarter_learning1">Smarter spaces for smarter learning.</string>
+    <string name="get_started">Get Started</string>
+    <string name="welcome_to_greendoorz">Welcome to GreenDoorz!</string>
+    <string name="book_it_claim_it">Book it. Claim it.</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="register">Register</string>
+    <string name="don_t_have_an_account">Don’t have an account? </string>
+    <string name="welcome_to">Welcome to </string>
+    <string name="greendoorz1">GreenDoorz!</string>
+    <string name="already_have_an_account">Already have an account?</string>
+
+    <!-- Profile page -->
+    <string name="my_profile">My Profile</string>
+    <string name="back">Back</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="stat_bookings">Bookings</string>
+    <string name="stat_hours">Hours</string>
+    <string name="stat_upcoming">Upcoming</string>
+    <string name="next_booking">Next booking</string>
+    <string name="section_account">Account</string>
+    <string name="section_settings">Settings</string>
+    <string name="label_email">Email</string>
+    <string name="label_mobile">Mobile No.</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="notifications">Notifications</string>
+    <string name="change_password">Change Password</string>
+    <string name="log_out">Log Out</string>
+    <string name="username_handle">\@%1$s</string>
+    <string name="notifications_on">Booking reminders on</string>
+    <string name="notifications_off">Booking reminders off</string>
+    <string name="logged_out">You have been logged out</string>
+    <string name="role_student">Student</string>
+    <string name="no_upcoming_booking">No upcoming bookings yet</string>
+    <string name="building_floor">%1$s · Floor %2$d</string>
+
+    <!-- Profile: dialogs -->
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="email">Email</string>
+    <string name="mobile_no">Mobile No.</string>
+    <string name="current_password">Current Password</string>
+    <string name="new_password">New Password</string>
+    <string name="retype_new_password">Retype New Password</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="profile_updated">Profile updated</string>
+    <string name="password_updated">Password updated</string>
+    <string name="log_out_confirm">Are you sure you want to log out?</string>
+    <string name="please_log_in">Please log in first</string>
+
+    <!-- Profile: error messages (same wording as Registration) -->
+    <string name="error_required">Required</string>
+    <string name="error_first_name">First name is required</string>
+    <string name="error_last_name">Last name is required</string>
+    <string name="error_email_required">Email is required</string>
+    <string name="error_email_invalid">Enter a valid email address</string>
+    <string name="error_email_taken">This email is already used by another account</string>
+    <string name="error_mobile_required">Mobile number is required</string>
+    <string name="error_wrong_password">Incorrect password</string>
+    <string name="error_password_short">Minimum %1$d characters required</string>
+    <string name="error_password_same">New password must be different</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_save_failed">Could not save. Please try again.</string>
+</resources>
